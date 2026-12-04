@@ -1,0 +1,10 @@
+# Runtime target: CPython 3.14 (64-bit)
+# Minimums below are the first stable lines that provide Python 3.14 support.
+fastapi>=0.118.3,<1.0
+uvicorn>=0.38.0,<1.0
+pandas>=2.3.3,<3.0
+numpy>=2.3.3,<3.0
+scipy>=1.16.1,<2.0
+scikit-learn>=1.7.2,<2.0
+python-multipart>=0.0.20
+pydantic>=2.12,<3.0

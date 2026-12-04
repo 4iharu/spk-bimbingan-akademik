@@ -1,0 +1,29 @@
+SIBIMA - SISTEM BIMBINGAN MAHASISWA
+===================================
+
+1. Ekstrak ZIP.
+2. Buka folder spk-bimbingan-akademik di VS Code.
+3. Pastikan Python 3.14 dan Node.js sudah terpasang.
+4. Klik dua kali START-WEBSITE.bat.
+5. Tunggu backend dan frontend selesai disiapkan.
+6. Ketika terminal frontend menampilkan "VITE ready", buka:
+   http://localhost:5173
+
+JANGAN tutup jendela terminal backend dan frontend selama menggunakan SIBIMA.
+Untuk menghentikan server, tekan Ctrl+C pada masing-masing terminal.
+
+FITUR:
+- Nama mahasiswa sebagai identitas data.
+- Pencarian berdasarkan nama saja.
+- Pengurutan data input: terbaru/terlama, abjad A-Z/Z-A, IPK, semester.
+- Notifikasi untuk input data, upload CSV, hapus data, simpan pengaturan,
+  dan penyelesaian/kegagalan analisis.
+- Dua metode: Naive Bayes + TOPSIS atau TOPSIS saja.
+- IPS Tren sudah dikeluarkan dari model dan perhitungan.
+
+CATATAN:
+Dataset bawaan tidak memiliki nama asli, sehingga pencarian nama pada dataset
+bawaan tidak menghasilkan kecocokan. Pencarian nama berfungsi untuk data
+pengguna yang memasukkan Nama Mahasiswa.
+
+Baca README.md untuk panduan lengkap dan catatan metodologi.
