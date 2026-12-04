@@ -66,7 +66,14 @@ DEFAULT_DIRECTIONS = {
     "Kategori Kehadiran": "benefit",
 }
 
-app = FastAPI(title="SIBIMA - Sistem Bimbingan Mahasiswa", version="1.1.0")
+app = FastAPI(
+    title="SIBIMA - Sistem Bimbingan Mahasiswa",
+    version="1.1.0",
+    docs_url="/api/docs",
+    redoc_url="/api/redoc",
+    openapi_url="/api/openapi.json",
+)
+
 cors_origins = [origin.strip() for origin in os.getenv("CORS_ORIGINS", "http://localhost:5173,http://127.0.0.1:5173").split(",") if origin.strip()]
 app.add_middleware(
     CORSMiddleware,
